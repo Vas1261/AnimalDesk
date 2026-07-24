@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">AnimalDesk</string>
+    <array name="dose">
+
+        <item>Select Dose...</item>
+
+
+    </array>
+    <string-array name="animal_category">
+        <item>Select Your Animal</item>
+        <item>Parrot</item><item>Sheep</item><item>Cow</item><item>Cat</item>
+        <item>Dog</item>
+    </string-array>
+    <string-array name="array_default_animal">
+        <item>Select Your Animal Type</item>
+    </string-array>
+    <string-array name="Parrot">
+
+        <item>Parrot1</item>
+
+        <item>Parrot2</item>
+
+        <item>Parrot3</item>
+
+    </string-array>
+
+    <string-array name="Sheep">
+
+        <item>Select Your Animal</item>
+        <item>Sheep 1</item><item>Sheep 2</item><item>Sheep 3</item><item>Sheep 4</item><item>Sheep 5</item><item>Sheep 6</item>
+        <item>Sheep 7</item><item>Sheep 8</item><item>Sheep 9</item>
+
+    </string-array>
+
+    <string-array name="Cow">
+        <item>Select Your Animal</item>
+        <item>Cow 1</item><item>Cow 2</item><item>Cow 3</item><item>Cow 4</item><item>Cow 5</item><item>Cow 6</item>
+        <item>Cow 7</item><item>Cow 8</item><item>Cow 9</item>
+    </string-array>
+
+    <string-array name="Cat">
+        <item>Select Your Animal</item>
+        <item>Cat 1</item><item>Cat 2</item><item>Cat 3</item><item>Cat 4</item><item>Cat 5</item><item>Cat 6</item>
+        <item>Cat 7</item><item>Cat 8</item><item>Cat 9</item>
+    </string-array>
+    <string-array name="Dog">
+        <item>Select Your Animal</item>
+        <item>Dog 1</item><item>Dog 2</item><item>Dog 3</item><item>Dog 4</item><item>Dog 5</item><item>Dog 6</item>
+        <item>Dog 7</item><item>Dog 8</item><item>Dog 9</item>
+    </string-array>
+
+</resources>
+

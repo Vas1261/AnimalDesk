@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "842175761255",
+    "project_id": "resume-a1a34",
+    "storage_bucket": "resume-a1a34.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:842175761255:android:324f1b71cf7ebef8317dc2",
+        "android_client_info": {
+          "package_name": "com.example.resume"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "842175761255-nulqcd8ng4ag600lsoqdf66ioa7takcm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArpCxCFvXtxqk7SZl3SUgtAoecvHfD4nM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "842175761255-nulqcd8ng4ag600lsoqdf66ioa7takcm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

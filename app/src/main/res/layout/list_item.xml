@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <!--<TextView
+        android:id="@+id/textViewanimal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:text="AnimalName"
+        android:textSize="20dp"
+        android:textStyle="bold">
+
+    </TextView>-->
+
+    <LinearLayout
+        android:id="@+id/linear2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+android:background="#fff"
+        android:padding="10dp"
+        android:weightSum="1">
+
+        <TextView
+            android:id="@+id/textViewID"
+            android:layout_width="5dp"
+            android:layout_height="wrap_content"
+            android:layout_weight=".1"
+            android:text="ID"
+            android:textColor="#4070ae"
+            android:textStyle="bold" />
+
+
+        <TextView
+            android:id="@+id/textViewType"
+            android:layout_width="20dp"
+            android:layout_height="wrap_content"
+            android:layout_weight=".2"
+            android:text="Animal"
+            android:textColor="#4070ae"
+            android:textStyle="bold" />
+        -->
+
+        <TextView
+            android:id="@+id/textViewDose"
+            android:layout_width="18dp"
+            android:layout_height="wrap_content"
+            android:layout_weight=".3"
+            android:text="Dose"
+            android:textColor="#4070ae"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/textViewDate"
+            android:layout_width="18dp"
+            android:layout_height="wrap_content"
+            android:layout_weight=".2"
+            android:text="Date"
+            android:textColor="#4070ae"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/delete"
+            android:layout_width="10dp"
+            android:layout_height="wrap_content"
+            android:layout_weight=".1"
+            app:srcCompat="@drawable/ic_baseline_delete_24" />
+    </LinearLayout>
+
+
+</RelativeLayout>

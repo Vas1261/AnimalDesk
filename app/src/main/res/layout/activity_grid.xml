@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/dogback"
+    tools:context=".GridActivity">
+
+
+
+    <!--<View
+        android:layout_width="270dp"
+        android:layout_height="2dp"
+        android:layout_marginLeft="47dp"
+        android:layout_marginTop="33dp"
+        android:background="#F6F5F5"
+
+        >
+
+    </View>-->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="30dp"
+        tools:ignore="UnknownId"
+   >
+        <TextView
+            android:id="@+id/welcome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Routine Vaccination"
+            android:textSize="30dp"
+            android:layout_marginTop="10dp"
+            android:textColor="#0D3C79"
+            android:textStyle="bold"
+           android:layout_gravity="center_horizontal"/>
+        <ImageView
+            android:id="@+id/anim"
+            android:layout_width="300dp"
+            android:layout_height="200dp"
+            android:layout_weight="1"
+            android:scaleType="fitXY"
+            android:layout_marginTop="30dp"
+            android:layout_gravity="center_horizontal"
+            app:srcCompat="@drawable/animal" />
+
+        <TextView
+            android:id="@+id/textanimal"
+
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_gravity="center_horizontal"
+            android:text="Animals"
+            android:layout_marginTop="10dp"
+            android:textColor="#0D3C79"
+            android:textSize="20dp"
+            android:textStyle="bold"
+            android:textAppearance="@style/TextAppearance.Material3.BodyLarge"/>
+
+        <ImageView
+            android:id="@+id/doct"
+            android:layout_width="300dp"
+            android:layout_height="200dp"
+            android:scaleType="fitXY"
+            android:layout_marginTop="30dp"
+            android:layout_gravity="center_horizontal"
+            app:srcCompat="@drawable/doctoress" />
+
+        <TextView
+            android:id="@+id/textdoctor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Doctors"
+            android:textColor="#0D3C79"
+            android:layout_marginTop="10dp"
+            android:textSize="20dp"
+            android:layout_gravity="center_horizontal"
+            android:textStyle="bold"
+            android:textAppearance="@style/TextAppearance.Material3.BodyLarge"/>
+    </LinearLayout>
+
+
+</RelativeLayout>
